@@ -1,0 +1,38 @@
+[general]
+name=Easy Search
+author=wsk170
+email=wsk170@gmail.com
+version=1.0.0
+
+icon=images/icon.png
+description=Make searching easy and intuitive
+about=✨ Features:
+  1. do searches in toolbar
+  2. instant search or manual search
+  3. records your search histories
+  4. show selected result attribute
+  📖 Usage:
+  1. Select a vector layer
+  2. Enter content in the search box
+  3. Click search button.
+  Or pick your prefer search options from toobar.
+  💡 Tips: change current map scale, select next result will use it.
+category=Plugins
+tags=search, vector, easy, quick
+
+supportsQt6=True
+qgisMinimumVersion=3.40
+qgisMaximumVersion=4.99
+
+server=False
+deprecated=False
+experimental=False
+hasProcessingProvider=False
+
+tracker=https://github.com/wsk170/easysearch/issues
+repository=https://github.com/wsk170/easysearch
+homepage=https://github.com/wsk170/easysearch
+
+changelog=
+  v1.0.0 2026/1/1:
+    Initial release
